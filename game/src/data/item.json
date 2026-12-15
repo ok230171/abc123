@@ -1,0 +1,9 @@
+[
+    { "id": "mat_rare_metal", "name": "レアメタル", "type": "material" },
+    { "id": "prod_cup", "name": "コップ", "type": "product", "imageKey": "recycled-products_1" },
+    { "id": "prod_new_can", "name": "新品の缶", "type": "product", "imageKey": "recycled-products_2" },
+    { "id": "prod_new_bottle", "name": "新品の瓶", "type": "product", "imageKey": "recycled-products_3" },
+    { "id": "prod_paper", "name": "トイレットペーパー", "type": "product", "imageKey": "recycled-products_4" },
+    { "id": "prod_chair", "name": "プラスチック製の椅子", "type": "product", "imageKey": "recycled-products_5" },
+    { "id": "prod_reuse_furniture", "name": "リユース家具", "type": "product", "imageKey": "Bulky-Waste_1" }
+]

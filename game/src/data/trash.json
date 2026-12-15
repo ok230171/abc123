@@ -1,0 +1,12 @@
+[
+    { "id": "trash_burnable", "name": "生ごみ", "category": "burnable", "imageKey": "Burnable-waste_1", "trashcanId": 1, "hint": "料理の後に出る野菜くずや食べ残し。水分をよく切れば、火で燃やすことができるよ！", "iconKey": "Burnable-waste_icon" },
+    { "id": "trash_unburnable", "name": "陶器（お皿）", "category": "unburnable", "imageKey": "Non-burnable-waste_1", "trashcanId": 2, "hint": "粘土を高温で焼き固めて作られたお皿。どれだけ熱い火に入れても燃え尽きることはないよ。", "iconKey": "Non-burnable-waste_icon" },
+    { "id": "trash_petbottle", "name": "ペットボトル", "category": "resource", "imageKey": "Recyclable-waste_1", "trashcanId": 3, "hint": "マークがついている飲料用の透明なボトル。洗ってリサイクルすれば、フリースや新しいボトルに生まれ変わるよ！", "iconKey": "Recyclable-waste_1_icon" },
+    { "id": "trash_can", "name": "アルミ缶", "category": "resource", "imageKey": "Recyclable-waste_2", "trashcanId": 3, "hint": "ジュースが入っていた軽い金属の缶。溶かせば何度でも新しい缶に生まれ変わる、リサイクルの王様！", "iconKey": "Recyclable-waste_2_icon" },
+    { "id": "trash_bottle", "name": "ガラス瓶", "category": "resource", "imageKey": "Recyclable-waste_3", "trashcanId": 3, "hint": "飲み物や調味料が入っていた容器。きれいに洗えば、砕いてまた新しいびんの材料にできるよ。", "iconKey": "Recyclable-waste_3_icon" },
+    { "id": "trash_paper", "name": "新聞紙・段ボール", "category": "resource", "imageKey": "Recyclable-waste_4", "trashcanId": 3, "hint": "文字が印刷された紙や荷物の箱。水に溶かしてインクを抜けば、新しいノートや段ボールに再生できるよ。", "iconKey": "Recyclable-waste_4_icon" },
+    { "id": "trash_plastic", "name": "肉・魚のトレイ", "category": "plastic", "imageKey": "Plastics-waste_1", "trashcanId": 4, "hint": "軽くて白い発泡スチロール製の皿。きれいに洗えば、再びプラスチック製品の原料になるよ。", "iconKey": "Plastics-waste_icon" },
+    { "id": "trash_bulky", "name": "タンス", "category": "bulky", "imageKey": "Bulky-Waste_1", "trashcanId": 5, "hint": "服をたくさんしまう大型の収納家具。修理してお手入れすれば、リユース品としてまた誰かが使えるよ。", "iconKey": "Bulky-Waste_icon" },
+    { "id": "trash_danger", "name": "モバイルバッテリー", "category": "danger", "imageKey": "Hazardous-waste_1", "trashcanId": 6, "hint": "スマホを充電する持ち運び電池。強い衝撃を受けたり、焼却炉で押しつぶされると火を噴いて大爆発するよ！", "iconKey": "Hazardous-waste_icon" },
+    { "id": "trash_appliance", "name": "電子レンジ", "category": "appliance", "imageKey": "Electronic-waste_1", "trashcanId": 7, "hint": "電波で食べ物を温める調理家電。粗大ごみにも見えるけど、電気で動く機械としてリサイクルするルートがあるよ。", "iconKey": "Electronic-waste_icon" }
+]
